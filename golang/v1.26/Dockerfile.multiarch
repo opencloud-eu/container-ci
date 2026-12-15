@@ -22,16 +22,7 @@ RUN apk update && \
         ca-certificates \
         build-base \
         attr \
-        imagemagick \
         inotify-tools \
-        glib \
-        expat \
-        librsvg \
-        libwebp \
-        libjpeg-turbo \
-        libpng \
-        giflib \
-        tiff \
         ncurses \
         mc \
         jq \
