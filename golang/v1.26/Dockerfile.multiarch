@@ -1,4 +1,4 @@
-FROM docker.io/golang:1.26-alpine3.24
+FROM docker.io/golang:1.26-alpine3.25
 
 RUN apk update && apk upgrade
 
@@ -22,20 +22,7 @@ RUN apk update && \
         ca-certificates \
         build-base \
         attr \
-        imagemagick \
         inotify-tools \
-        vips \
-        vips-dev \
-        vips-magick \
-        vips-tools \
-        glib \
-        expat \
-        librsvg \
-        libwebp \
-        libjpeg-turbo \
-        libpng \
-        giflib \
-        tiff \
         ncurses \
         mc \
         jq \
@@ -45,6 +32,6 @@ RUN apk update && \
 
 WORKDIR /app
 
-RUN go version && vips --version
+RUN go version
 
 CMD ["/bin/bash"]
