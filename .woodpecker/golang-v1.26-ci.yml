@@ -26,6 +26,9 @@ when:
     path:
       - 'golang/v1.26/**'
       - '.woodpecker/golang-v1.26-ci.yml'
+  - event: cron
+    cron: weekly
+    branch: ${CI_REPO_DEFAULT_BRANCH}
   - event: pull_request
   - event: tag
 
@@ -68,4 +71,7 @@ steps:
       - branch: ${CI_REPO_DEFAULT_BRANCH}
         event:
           - push
+      - branch: ${CI_REPO_DEFAULT_BRANCH}
+        event: cron
+        cron: weekly
       - event: tag
