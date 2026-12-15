@@ -24,10 +24,6 @@ RUN apk update && \
         attr \
         imagemagick \
         inotify-tools \
-        vips \
-        vips-dev \
-        vips-magick \
-        vips-tools \
         glib \
         expat \
         librsvg \
@@ -45,6 +41,6 @@ RUN apk update && \
 
 WORKDIR /app
 
-RUN go version && vips --version
+RUN go version
 
 CMD ["/bin/bash"]
