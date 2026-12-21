@@ -65,7 +65,6 @@ steps:
       platforms: *publish_platforms
       repo: *publish_repos
       tags:
-        - latest
         - *golang_version
     when:
       - branch: ${CI_REPO_DEFAULT_BRANCH}
