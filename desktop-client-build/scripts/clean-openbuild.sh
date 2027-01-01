@@ -67,4 +67,7 @@ find ./bin \( -type f -o -type l \) \
     ! -name "lrelease-pro" \
     ! -name "lupdate-pro" \
     ! -name "ltext2id" \
+    ! -name "harmonydeployqt" \
+    ! -name "harmonydeployqt6" \
+    ! -name "harmonyostestrunner" \
     -delete
